@@ -31,8 +31,8 @@ repos:
           [
             typing_extensions,
             pytest,
-            tensorflow==2.14.0,
-            qkeras==0.9.0,
+            tensorflow,
+            qkeras-v3,
           ]
 
   # YAML/TOML validation and misc checks

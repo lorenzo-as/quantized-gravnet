@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/lorenzo-as/quantized-gravnet/actions/workflows/ci.yml/badge.svg)](https://github.com/lorenzo-as/quantized-gravnet/actions/workflows/ci.yml)
 
-A Tensorflow + QKeras-based implementation of the **GravNet** architecture.
+A Tensorflow + QKerasV3-based implementation of the **GravNet** architecture.
 
 This package provides:
 - `GravNetCore` - the core neighbour-aggregation logic
@@ -17,7 +17,7 @@ This package provides:
 This package is pinned for reproducibility with:
 
 - **TensorFlow 2.14.0**
-- **QKeras 0.9.0**
+- **QKeras-v3 1.2.1**
 
 ```bash
 pip install "quantized-gravnet @ git+https://github.com/lorenzo-as/quantized-gravnet.git@v0.1.0"

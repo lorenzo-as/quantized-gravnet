@@ -11,23 +11,23 @@ classifiers = [
   "Operating System :: OS Independent"
 ]
 dependencies = [
-  "tensorflow==2.14.0",
-  "qkeras==0.9.0",
-  "pyparsing>=3.0"
+  "tensorflow",
+  "qkeras-v3",
+  "pyparsing"
 ]
-description = "A quantized QKeras-based implementation of the GravNet architecture."
+description = "A quantized QKerasV3-based implementation of the GravNet architecture."
 name = "quantized-gravnet"
 readme = "README.md"
-requires-python = ">=3.10, <3.12"
+requires-python = ">=3.10"
 version = "0.1.0"
 
 [project.optional-dependencies]
 dev = [
-  "pre-commit==4.3.0",
-  "pyright==1.1.407",
-  "pytest==8.4.2",
-  "ruff==0.13.3",
-  "toml-sort==0.23.1"
+  "pre-commit",
+  "pyright",
+  "pytest",
+  "ruff",
+  "toml-sort"
 ]
 
 [tool.pytest.ini_options]
